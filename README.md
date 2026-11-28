@@ -142,3 +142,44 @@ For reproducibility, run all notebook cells in order. Output files are exported 
 ## LinkedIn Project Description
 
 Developed an end-to-end retail analytics project using Python, Pandas, NumPy, Matplotlib, and Seaborn. Combined sales, product, customer, and store data; implemented data-quality checks and feature engineering; and analysed revenue, profitability, category performance, customer value, repeat purchasing, and RFM segments. The project includes visualizations, verified executive-summary metrics, business recommendations, and reproducible analysis steps.
+
+## Project Overview
+
+This project analyzes sales, profitability, product performance, and customer behavior for a global electronics retailer.
+
+## Tools & Technologies
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Power BI
+- Jupyter Notebook
+
+## Project Files
+
+- [Python Analysis Notebook](Global_Electronics_Retailer_Portfolio.ipynb)
+- [Power BI Dashboard](powerbi/Global_Electronics_Retailer.pbix)
+- [Power BI Project Details](powerbi/README.md)
+
+## Power BI Dashboard Screenshots
+
+### Home Page
+![Home Page](powerbi/Screenshots/Home_Page.png)
+
+### Executive Overview
+![Executive Overview](powerbi/Screenshots/Executive_Overview.png)
+
+### Store Sales Analysis
+![Store Sales Analysis](powerbi/Screenshots/Store_Sales_Analysis.png)
+
+### Product Performance
+![Product Performance](powerbi/Screenshots/Product_Performance.png)
+
+### Customer Analytics
+![Customer Analytics](powerbi/Screenshots/Customer_Analytics.png)
+
+## GitHub Repository
+
+[View the complete project](https://github.com/basaknilabja/global-electronics-retailer-analytics)
